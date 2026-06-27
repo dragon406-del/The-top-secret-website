@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Top Secret Website</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+.watermark {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-30deg);
+    color: rgba(255, 255, 255, 0.05);
+    font-size: 100px;
+    font-weight: bold;
+    z-index: 99;
+    pointer-events: none;
+}
+
+/* Mobile */
+@media(max-width:768px){
+        .hero h1{
+        font-size:42px;
+    }
+
+    .card{
+        width:90%;
+    }
+}
+
+
+body{
+    background:#000000;
+    margin:0;
+}
+
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-evenly;
+    gap: 50px;
+    background-color: #29292B;
+    list-style: none;
+    width: 200vw;
+    box-shadow: 0 0 30px 0;
+    color: #00FF88;
+}
+.navbar a:hover{
+    color:#00FF88;
+}
+.logo{ 
+    margin: 0;
+}
+.nav32{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    text-decoration: none;
+    list-style: none;
+}
+
+/* Navbar */
+nav{
+    color:skyblue;
+    padding:15px 50px;
+}
+
+nav h2{
+    display:inline;
+}
+.resume{
+    background-color: #32B12F;
+    color: #fff;
+    border: #137A11;
+    border-radius: 5px;
+    box-shadow:0 0 5px #00FF88;
+    padding: 3px;
+}
+.cover{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+    padding: 20px;
+    height: 200%;
+    width: 200%;
+    position: fixed background;
+    top: 80%;
+    left: 50%;
+}
+/* Hero Section */
+.hero {
+    text-align: center;
+    text-justify: center;
+    margin-top: 40px;
+    width:60vw;
+    position: absolute;
+    top: 20vh;
+    left: 50vw;
+}
+
+.hero h1 {
+    color: #00FF88;
+    font-size: 50px;
+    text-shadow: 0 0 15px #00FF88;
+}
+
+.hero button {
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #00FF88;
+    border: none;
+    border-radius:8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition:0.3s;
+}
+
+.hero button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 15px #00FF88;
+}
+
+
+.hero a{
+    text-decoration:none;
+    color:black;
+    padding:12px 25px;
+    
+}
+/* Course Section */
+.courses{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 20px;
+    position: absolute;
+    top: 50vh;
+    left: 85%;
+    width:100vw;
+}
+section{
+    position: relative;
+    top: 20px;
+    left: 20vw;
+}
+
+section h2{
+    font-size: 30px;
+    color:#FF1000;
+    position: absolute;
+    top: 2vh;
+    left: 23%;
+    width: 50vw;
+    text-shadow: 2px 2px 5px #383636;
+    }
+
+.course-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 90%;
+    position: absolute;
+    top: 300px;
+    left: -50%;
+}
+
+.card {
+    background: #141414;
+    color: grey;
+    text-justify: center;
+    border: 2px solid #555454;
+    width: 350px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 20px 0 #00FF88;
+    margin: 50px auto;
+    transition: all 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 5px 5px 25px red;
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.card h3 {
+    margin: 15px 0;
+    text-justify: left;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    font-size: 24px;
+}
+.learn{
+    display:block;
+    text-decoration:none;
+    background:#00CC66;
+    color:white;
+    font-size: 20px;
+    padding: 20px 20px;
+    margin-bottom:10px;
+    border-radius:5px;
+    height: 10px;
+    width: 500px;
+}
+.join {
+    height: 40px;
+    width: 100px;
+    padding: 4px;
+    background: #28a745;
+    color: #fff;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 8px;
+}
+.card a{
+    text-decoration:none;
+    background:#28a745;
+    color:white;
+    border-radius:5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 20px;
+    width: 300px;
+}
+
+.navi{
+    height: 70px;
+    padding:15px;
+    animation:slideDown 1s ease;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    display: flex;
+    align-items: center;
+}
+section div button{
+    margin-top: 20px;
+    background-color: #6A6868;
+    border-radius: 1px;
+}
+
+nav ul li ul{
+    margin:0 20px;
+    color:#F90000;
+}
+
+nav ul li a{
+    color:#FFFFFF;
+    text-decoration:none;
+    font-size:18px;
+    transition:0.3s;
+    display: flex;
+    align-items: center;
+}
+
+nav ul li a:hover{
+    color:#FF0000;
+    display: flex;
+    
+}
+li :nth-child(7) a:hover{
+    color:green;
+    display: flex;
+}
+
+nav ul li ul{
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    width: 300px;
+    position: absolute;
+    top: 56px;
+    left: 70vw;
+    text-justify: left;
+    background-color: #484444;
+    margin: 10px;
+    border-radius: 8px;
+    border: 1px solid #FBF0E0;
+    border-top: 2px solid #29292B;
+    padding-bottom: 10px;
+    z-index: 98;
+}
+
+nav ul li:hover ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    }
+nav ul li ul li{
+    width: 100%;
+    padding-left: 20px;
+}
+nav ul li ul a{
+    font-size: 24px;
+    color: #fff;
+}
+hr{
+    background-color: #3C3B3B;
+    border: #0E4310;
+    box-shadow: 0 0 5px 0 #00FF88;
+    height: 5px;
+    width: 200vw;
+    margin-top: 20px;
+    position: absolute;
+    top: 90vh;
+    left: 0;
+}
+.logo {
+    color: #00FF88;
+    font-size: 30px;
+    font-weight: bold;
+}
+p{
+    color: blue;
+}
+#thanks{
+    margin-top:40px;
+    color:#00FF88;
+    font-size:30px;
+    text-shadow:0 0 10px #00FF88;
+}
+marquee{
+    width: 700px;
+    position: absolute;
+    top: 400vh;
+    left: 0;
+}
+
+/* Default styles */
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+/* For screens 2400px and wider */
+@media screen and (max-width: 1400px) {
+
+    body {
+        font-size: 24px;
+    }
+
+    .course-container {
+        max-width: 1400px;
+    }
+    .hero {
+        height: 100vh;
+    }
+
+    .hero h1 {
+        font-size: 4rem;
+    }
+
+    .hero p {
+        font-size: 2rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="watermark"> DESIGNED BY DRAGONFLY</div>  
+</div>
+
+<!-- Navbar -->
+<header class="navbar">
+    <nav>
+        <h1 class="logo">LOGO</h1>
+    </nav>
+    <nav class="navi">
+        <ul class="nav32">
+            <li><a href="#">Home</a>
+            <div class="multi_nav">
+                <ul>
+                    <li><a href="pendulam.html">Ultra Best Courses</a></li>
+                    <li><a href="service.html">Mega Best Courses</a></li>
+                    <li><a href="form.html">Best Courses</a></li>
+                    <li><a href="text.html">Semi Best Courses</a></li>
+                    <li><a href="table.html">Normal Courses</a></li>
+                </ul>
+            </div>
+            </li>
+            <li><a href="edit.html">About</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="text.html">Contact</a></li>
+            <button type="submit"class="resume">Resume</button>
+
+        </ul>
+           
+        </nav>
+        <script>
+    function toggleMenu() {
+        document.getElementById("navLinks").classList.toggle("active");
+    }
+</script>
+
+</header>
+<div>
+    <div class="cover"><img src="IMG-20260627-WA0001.jpg" alt="" /></div>
+    
+
+<!-- Welcome Section -->
+<section class="hero">
+    <h1>Welcome To My Website</h1
+    <button>
+    <a href="pendulam.html">Get Started</a>
+    </button>
+     
+</section>
+
+<!-- Courses -->
+<p></p>
+<hr 
+<p></p>
+<section class="courses">
+    
+   
+
+    <div class="course-container">
+        
+         <h2><u>All Courses</u></h2>
+
+        <div class="card">
+            <img src="images (1).jpg" alt="">
+            <h3>Basic Coding</h3>
+            <a href="coading.html" class="learn">Learn More</a>
+            <button type="submit" class="join">JOIN NOW</button>
+        </div>
+
+        <div class="card">
+            <img src="images (2).jpg" alt="">
+            <h3>Web Devolopment</h3>
+            <a href="web_devplopment.html" class="learn">Learn More</a>
+            <button type="submit" class="join">JOIN NOW</button>
+        </div>
+
+        <div class="card">
+            <img src="images.jpeg" alt="">
+            <h3>Just Python</h3>
+            <a href="python.html" class="learn">Learn More</a>
+            <button type="submit"  class="join">JOIN NOW</button>
+        </div>
+
+    </div>
+</section>
+<marquee id="thanks" 
+scrollamount="10">
+Thank You For Visiting!
+</marquee>
+    <div class="cover"></div>
+</body>
+</html>
